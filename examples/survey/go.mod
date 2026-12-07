@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/SCKelemen/clix/v2 v2.4.1
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 )
 
 require (
